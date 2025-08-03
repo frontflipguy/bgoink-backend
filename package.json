@@ -1,0 +1,16 @@
+{
+  "name": "bgoink-node",
+  "version": "1.0.0",
+  "description": "node project",
+  "main": "app.js",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "Bradley",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "events": "^3.3.0",
+    "express": "^5.1.0"
+  }
+}
